@@ -1,0 +1,262 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#130d20">
+<meta name="description" content="A special birthday surprise made with Love for Aditi.">
+
+<title>Happy Birthday Aditi ❤️</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="assets/style.css">
+</head>
+
+<body>
+
+<canvas id="confetti"></canvas>
+
+<div class="ambient ambient-one"></div>
+<div class="ambient ambient-two"></div>
+
+<header class="topbar">
+  <a class="brand" href="#welcome">
+    with love <span>♡</span>
+  </a>
+
+  <button class="music-toggle" id="musicToggle" aria-label="Play or pause music">
+    ♫ <span id="musicLabel">Play music</span>
+  </button>
+</header>
+
+<main>
+
+  <!-- PAGE 1: WELCOME -->
+  <section class="page active" id="welcome" aria-labelledby="welcomeTitle">
+
+    <div class="eyebrow">A little surprise, made just for you</div>
+
+    <div class="hero-heart">♡</div>
+
+    <h1 id="welcomeTitle">
+      Today is all about<br>
+      <em id="heroName">Aditi</em>
+    </h1>
+
+    <p class="lead">
+      A little collection of love, laughter and beautiful memories.
+      Are you ready?
+    </p>
+
+    <button class="primary" data-go="cake">
+      Open your surprise <span>→</span>
+    </button>
+
+    <div class="page-hint">YOUR SPECIAL DAY · 01 / 04</div>
+
+  </section>
+
+
+  <!-- PAGE 2: CAKE CUTTING -->
+  <section class="page" id="cake" aria-labelledby="cakeTitle">
+
+    <div class="eyebrow">Make a wish</div>
+
+    <h2 id="cakeTitle">
+      A cake made<br>
+      just for <em id="cakeName">Aditi</em>
+    </h2>
+
+    <p class="lead">
+      Close your eyes, make a beautiful wish,
+      and get ready to celebrate.
+    </p>
+
+    <div class="cake-scene">
+
+      <div class="flames" id="flames">
+        <i></i>
+        <i></i>
+        <i></i>
+      </div>
+
+      <div class="candles">
+        <b></b>
+        <b></b>
+        <b></b>
+      </div>
+
+      <div class="cake-top"></div>
+
+      <div class="cake-body">
+        <span>♡</span>
+      </div>
+
+      <div class="cake-plate"></div>
+
+    </div>
+
+    <div class="button-row">
+
+      <button class="secondary" id="blowCandles">
+        Blow candles ✨
+      </button>
+
+      <button class="primary" data-go="memories">
+        Continue <span>→</span>
+      </button>
+
+    </div>
+
+    <p class="small-note" id="wishNote">
+      Tap “Blow candles” to make your wish come true.
+    </p>
+
+    <div class="page-hint">THE CELEBRATION · 02 / 04</div>
+
+  </section>
+
+
+  <!-- PAGE 3: PHOTO MEMORIES -->
+  <section class="page" id="memories" aria-labelledby="memoriesTitle">
+
+    <div class="eyebrow">Little moments, forever memories</div>
+
+    <h2 id="memoriesTitle">
+      A thousand reasons<br>
+      to <em>smile</em>
+    </h2>
+
+    <p class="lead">
+      Every picture holds a little piece of a beautiful story.
+    </p>
+
+    <div class="gallery-wrap">
+
+      <div class="photo-frame">
+
+        <img id="slideImage" alt="A special memory" hidden>
+
+        <div class="photo-placeholder" id="photoPlaceholder">
+          <div>♡</div>
+
+          <strong>Your memories will appear here</strong>
+
+          <span>
+            Add your photos to the
+            <code>photos</code> folder before deploying.
+          </span>
+        </div>
+
+        <div class="photo-shade">
+          <span id="photoCaption">A memory to keep forever ♡</span>
+        </div>
+
+      </div>
+
+      <div class="gallery-meta">
+        <span id="photoCounter">0 / 0</span>
+        <span id="photoStatus">Preparing memories…</span>
+      </div>
+
+      <div class="progress">
+        <span id="progressBar"></span>
+      </div>
+
+      <div class="button-row gallery-controls">
+
+        <button class="secondary" id="previousPhoto">
+          ← Previous
+        </button>
+
+        <button class="secondary" id="pauseSlideshow">
+          Ⅱ Pause
+        </button>
+
+        <button class="secondary" id="nextPhoto">
+          Next →
+        </button>
+
+      </div>
+
+    </div>
+
+    <div class="button-row page-actions">
+
+      <button class="text-button" data-go="cake">
+        ← Back
+      </button>
+
+      <button class="primary" data-go="message">
+        One last surprise <span>→</span>
+      </button>
+
+    </div>
+
+    <div class="page-hint">OUR MEMORIES · 03 / 04</div>
+
+  </section>
+
+
+  <!-- PAGE 4: FINAL BIRTHDAY MESSAGE -->
+  <section class="page" id="message" aria-labelledby="messageTitle">
+
+    <div class="eyebrow">A message from the heart</div>
+
+    <div class="letter-icon">✉</div>
+
+    <h2 id="messageTitle">
+      A little note<br>
+      <em>for you</em>
+    </h2>
+
+    <div class="letter">
+      <p id="typedMessage"></p>
+      <span class="typing-cursor">|</span>
+    </div>
+
+    <p class="final-wish">
+      May your days be as lovely as your smile.
+      Happy Birthday! ♡
+    </p>
+
+    <button class="primary" id="finalCelebrate">
+      Celebrate once more ✨
+    </button>
+
+    <div class="button-row page-actions">
+
+      <button class="text-button" data-go="memories">
+        ← Back to memories
+      </button>
+
+      <button class="text-button" data-go="welcome">
+        Start again ↺
+      </button>
+
+    </div>
+
+    <div class="page-hint">WITH ALL MY LOVE · 04 / 04</div>
+
+  </section>
+
+</main>
+
+
+<footer>
+  Made with <span>♥</span> especially for
+  <strong id="footerName">Aditi</strong>
+</footer>
+
+<!-- One music player stays active across all page views -->
+<audio id="birthdayMusic" loop preload="auto"></audio>
+
+<script src="assets/app.js"></script>
+
+</body>
+</html>
